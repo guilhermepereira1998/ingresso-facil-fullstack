@@ -1,0 +1,11 @@
+{
+  "project": "ingresso-facil-v2",
+  "transport": "HTTP FastAPI + PostgreSQL local Docker",
+  "requests": 2000,
+  "concurrency": 40,
+  "failures": 0,
+  "p95ms": 691,
+  "maxMs": 874,
+  "durationSeconds": 24.9,
+  "status": "PASS"
+}
