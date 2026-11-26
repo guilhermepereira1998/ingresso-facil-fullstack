@@ -1,0 +1,26 @@
+{
+  "project": "ingresso-facil-v2",
+  "environment": "Docker PostgreSQL 16 isolated, direct serverless handler",
+  "requests": 1402,
+  "concurrency": 32,
+  "statusCounts": {
+    "200": 1002,
+    "201": 26,
+    "409": 214,
+    "422": 160
+  },
+  "unexpected": 0,
+  "capacity": {
+    "attempts": 160,
+    "sales": 25,
+    "blocked": 135
+  },
+  "sameSeatOrCheckin": {
+    "attempts": 80,
+    "accepted": 1
+  },
+  "p95ms": 75,
+  "maxMs": 1442,
+  "durationSeconds": 3.1,
+  "status": "PASS"
+}

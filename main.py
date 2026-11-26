@@ -19,6 +19,8 @@ def query(statement,params=(),one=False):
                 cur.execute(statement,params or None)
                 if not cur.description:return None
                 return cur.fetchone() if one else cur.fetchall()
+    except (psycopg.errors.SerializationFailure, psycopg.errors.DeadlockDetected):
+        raise HTTPException(409,"Conflito temporario; tente novamente")
     except psycopg.errors.UniqueViolation:
         raise HTTPException(409,"Registro duplicado ou ingresso ja utilizado")
     except psycopg.errors.ForeignKeyViolation:

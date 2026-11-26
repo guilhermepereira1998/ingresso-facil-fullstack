@@ -30,7 +30,7 @@ export default async function handler(req){
   return await routes(req,path);
  }catch(e){
   if(e instanceof HttpError)return reply({detail:e.message},e.status);
-  if(["23505","23503","23514"].includes(e.code))return reply({detail:"Regra de integridade violada: duplicidade, lotacao ou referencia invalida"},409);
+  if(["23505","23503","23514","40001","40P01"].includes(e.code))return reply({detail:"Regra de integridade violada: duplicidade, lotacao ou referencia invalida"},409);
   if(["22007","22008","22P02","23502","22001"].includes(e.code))return reply({detail:"Dados invalidos"},422);
   console.error("API failure",e.code||e.name);return reply({detail:"Servico temporariamente indisponivel"},503);
  }
