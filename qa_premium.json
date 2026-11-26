@@ -1,0 +1,11 @@
+{
+  "status": "PASS",
+  "steps": [
+    "sound opt-in/off",
+    "live metrics and reduced motion",
+    "create event/participant/ticket/checkin and capacity",
+    "filter, responsive 320–1440 and keyboard",
+    "academic queries and downloads"
+  ],
+  "errors": []
+}
