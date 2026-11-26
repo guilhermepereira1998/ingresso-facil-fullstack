@@ -1,0 +1,11 @@
+{
+  "status": "PASS",
+  "steps": [
+    "evento, participante, emissao e checkin",
+    "consulta real",
+    "seis arquivos para download",
+    "desktop/mobile sem erros de pagina ou assets"
+  ],
+  "errors": [],
+  "bad": []
+}
