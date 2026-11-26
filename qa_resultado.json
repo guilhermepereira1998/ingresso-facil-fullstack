@@ -1,0 +1,26 @@
+{
+  "projeto": "ingresso-facil-v2",
+  "postgresql": "16",
+  "tabelas": {
+    "categorias_evento": 5,
+    "checkins": 20,
+    "evento_organizador": 20,
+    "eventos": 10,
+    "ingressos": 24,
+    "locais": 10,
+    "lotes": 20,
+    "organizadores": 10,
+    "pagamentos": 24,
+    "parcelas": 24,
+    "participantes": 30,
+    "telefones": 30
+  },
+  "scripts": "PASS",
+  "views": 2,
+  "testes_restricoes": 11,
+  "concorrencia": {
+    "tentativas": 30,
+    "sucesso": 1
+  },
+  "status": "PASS"
+}

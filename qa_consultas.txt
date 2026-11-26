@@ -1,0 +1,184 @@
+Semana de Tecnologia|2026-12-03
+Evento 2|2026-12-10
+Evento 3|2026-12-17
+Evento 4|2026-12-24
+Evento 5|2026-12-31
+Evento 6|2027-01-07
+Evento 7|2027-01-14
+Evento 8|2027-01-21
+Evento 9|2027-01-28
+Evento 10|2027-02-04
+Categoria 1
+Categoria 3
+Categoria 4
+Categoria 5
+Participante demonstracao|Evento 2|25.00
+Participante confirmado|Evento 3|25.00
+Participante 3|Evento 4|25.00
+Participante 4|Evento 5|25.00
+Participante 5|Evento 6|25.00
+Participante 6|Evento 7|25.00
+Participante 7|Evento 8|25.00
+Participante 8|Semana de Tecnologia|25.00
+Participante 9|Evento 2|25.00
+Participante 10|Evento 3|25.00
+Participante 11|Evento 4|25.00
+Participante 12|Evento 5|25.00
+Participante 13|Evento 6|25.00
+Participante 14|Evento 7|25.00
+Participante 15|Evento 8|25.00
+Participante 16|Semana de Tecnologia|25.00
+Participante 17|Evento 2|25.00
+Participante 18|Evento 3|25.00
+Participante 19|Evento 4|25.00
+Participante 20|Evento 5|25.00
+Participante 21|Evento 6|25.00
+Participante 22|Evento 7|25.00
+Participante 23|Evento 8|25.00
+Participante 24|Semana de Tecnologia|25.00
+Semana de Tecnologia|Organizador 1|Local 1|Principal
+Evento 2|Organizador 2|Local 2|Principal
+Evento 3|Organizador 3|Local 3|Principal
+Evento 4|Organizador 4|Local 4|Principal
+Evento 5|Organizador 5|Local 5|Principal
+Evento 6|Organizador 6|Local 6|Principal
+Evento 7|Organizador 7|Local 7|Principal
+Evento 8|Organizador 8|Local 8|Principal
+Evento 9|Organizador 9|Local 9|Principal
+Evento 10|Organizador 10|Local 10|Principal
+Semana de Tecnologia|Organizador 2|Local 1|Apoio
+Evento 2|Organizador 3|Local 2|Apoio
+Evento 3|Organizador 4|Local 3|Apoio
+Evento 4|Organizador 5|Local 4|Apoio
+Evento 5|Organizador 6|Local 5|Apoio
+Evento 6|Organizador 7|Local 6|Apoio
+Evento 7|Organizador 8|Local 7|Apoio
+Evento 8|Organizador 9|Local 8|Apoio
+Evento 9|Organizador 10|Local 9|Apoio
+Evento 10|Organizador 1|Local 10|Apoio
+Participante 25
+Participante 26
+Participante 27
+Participante 28
+Participante 30
+Participante 29
+1|2026-11-26 22:29:54.82993+00
+2|2026-11-26 22:29:54.82993+00
+3|2026-11-26 22:29:54.82993+00
+4|2026-11-26 22:29:54.82993+00
+5|2026-11-26 22:29:54.82993+00
+6|2026-11-26 22:29:54.82993+00
+7|2026-11-26 22:29:54.82993+00
+8|2026-11-26 22:29:54.82993+00
+9|2026-11-26 22:29:54.82993+00
+10|2026-11-26 22:29:54.82993+00
+11|2026-11-26 22:29:54.82993+00
+12|2026-11-26 22:29:54.82993+00
+13|2026-11-26 22:29:54.82993+00
+14|2026-11-26 22:29:54.82993+00
+15|2026-11-26 22:29:54.82993+00
+16|2026-11-26 22:29:54.82993+00
+17|2026-11-26 22:29:54.82993+00
+18|2026-11-26 22:29:54.82993+00
+19|2026-11-26 22:29:54.82993+00
+20|2026-11-26 22:29:54.82993+00
+21|
+24|
+23|
+22|
+Categoria 1|
+Categoria 3|
+Categoria 4|
+Categoria 5|
+Categoria 2|Categoria 1
+Evento 2
+Evento 3
+Evento 4
+Evento 5
+Evento 6
+Evento 7
+Evento 8
+Semana de Tecnologia
+Evento 10
+Evento 9
+Especial|25.00
+Especial|25.00
+Especial|25.00
+Especial|25.00
+Especial|25.00
+Especial|25.00
+Especial|25.00
+Especial|25.00
+Especial|25.00
+Especial|30.00
+3.0000000000000000
+3|3|75.00|25.0000000000000000|25.00|25.00
+5|3|75.00|25.0000000000000000|25.00|25.00
+4|3|75.00|25.0000000000000000|25.00|25.00
+6|3|75.00|25.0000000000000000|25.00|25.00
+2|3|75.00|25.0000000000000000|25.00|25.00
+7|3|75.00|25.0000000000000000|25.00|25.00
+1|3|75.00|25.0000000000000000|25.00|25.00
+8|3|75.00|25.0000000000000000|25.00|25.00
+3|3
+5|3
+4|3
+6|3
+2|3
+7|3
+1|3
+8|3
+o10@example.test
+o1@example.test
+p7@example.test
+p3@example.test
+p13@example.test
+p27@example.test
+o2@example.test
+p18@example.test
+p20@example.test
+o9@example.test
+o7@example.test
+o4@example.test
+p10@example.test
+p16@example.test
+p24@example.test
+p22@example.test
+p26@example.test
+o6@example.test
+p14@example.test
+p5@example.test
+p25@example.test
+p19@example.test
+o3@example.test
+p29@example.test
+p30@example.test
+p28@example.test
+p11@example.test
+p4@example.test
+o8@example.test
+p17@example.test
+p12@example.test
+p8@example.test
+p6@example.test
+p2@example.test
+p9@example.test
+o5@example.test
+p15@example.test
+p1@example.test
+p23@example.test
+p21@example.test
+21|6|21|2|41aa20d4-11ce-4228-91e4-c57375b6eec9|25.00|f
+22|7|22|2|eb0e06c7-8c39-4f48-b769-ba15adcc50f2|25.00|f
+23|8|23|2|72e82fb9-0226-4c28-b31b-2da0c21d58cb|25.00|f
+24|1|24|2|866c8b76-997a-4ed4-a1af-fa8ac8b9d08d|25.00|f
+1|Semana de Tecnologia|2026-12-03|50|3|47|2|75.00
+2|Evento 2|2026-12-10|50|3|47|3|75.00
+3|Evento 3|2026-12-17|50|3|47|3|75.00
+4|Evento 4|2026-12-24|50|3|47|3|75.00
+5|Evento 5|2026-12-31|50|3|47|3|75.00
+6|Evento 6|2027-01-07|50|3|47|2|75.00
+7|Evento 7|2027-01-14|50|3|47|2|75.00
+8|Evento 8|2027-01-21|50|3|47|2|75.00
+9|Evento 9|2027-01-28|50|0|50|0|0
+10|Evento 10|2027-02-04|50|0|50|0|0
