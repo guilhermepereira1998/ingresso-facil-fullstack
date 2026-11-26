@@ -11,3 +11,6 @@ Execute CREATE DATABASE em autocommit conectado a postgres; reconecte ao novo ba
 Os scripts de init do Docker sao derivados desses arquivos; mantenha-os sincronizados.
 ## Limites
 Aplicacao de demonstracao local, sem autenticacao, dados ficticios e sem pagamento real. Nao exponha na internet com dados pessoais. A publicacao exige backend HTTPS, controle de acesso e configuracao de origem/rota; Netlify sozinho nao executa FastAPI.
+
+## Netlify (adaptador serverless)
+O diretório netlify/ contém funções JS, consultas parametrizadas e migrations PostgreSQL. Requer conta autenticada, plano com Netlify Database ou DATABASE_URL de banco autorizado e validação em deploy preview antes de publicar. Use apenas dados fictícios; a API online aceita e-mails de exemplo. Não publicar credenciais. O backend FastAPI continua sendo a versão local.

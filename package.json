@@ -1,0 +1,10 @@
+{
+    "name":  "ingresso-facil-v2",
+    "version":  "2.0.0",
+    "private":  true,
+    "type":  "module",
+    "dependencies":  {
+                         "@netlify/database":  "2.0.4",
+                         "pg":  "8.16.3"
+                     }
+}
