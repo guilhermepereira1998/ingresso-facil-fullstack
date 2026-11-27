@@ -5,7 +5,8 @@
     "author": "Waqas Ahmad Wicky",
     "license": "https://www.pexels.com/license/",
     "video": "/assets/previews/encontro.mp4",
-    "poster": "/assets/previews/encontro.webp"
+    "poster": "/assets/previews/encontro.webp",
+    "seconds": 8
   },
   {
     "key": "show",
@@ -13,6 +14,25 @@
     "author": "Milan Kiro",
     "license": "https://www.pexels.com/license/",
     "video": "/assets/previews/show.mp4",
-    "poster": "/assets/previews/show.webp"
+    "poster": "/assets/previews/show.webp",
+    "seconds": 8
+  },
+  {
+    "key": "esporte",
+    "source": "https://www.pexels.com/video/exciting-marathon-event-with-diverse-participants-28681764/",
+    "author": "Miguel Guerra",
+    "license": "https://www.pexels.com/license/",
+    "video": "/assets/previews/esporte.mp4",
+    "poster": "/assets/previews/esporte.webp",
+    "seconds": 6
+  },
+  {
+    "key": "palestra",
+    "source": "https://www.pexels.com/video/public-speaker-17017674/",
+    "author": "Max Medyk",
+    "license": "https://www.pexels.com/license/",
+    "video": "/assets/previews/palestra.mp4",
+    "poster": "/assets/previews/palestra.webp",
+    "seconds": 6
   }
 ]
