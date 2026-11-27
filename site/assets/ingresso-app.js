@@ -7,7 +7,17 @@ async function api(path,method='GET',data){
  let result; try {result=await response.json()} catch {throw new Error('A API retornou uma resposta inválida.');}
  if(!response.ok){let detail=result.detail;throw new Error(typeof detail==='string'?detail:'Não foi possível concluir a operação.');}return result;
 }
+const isolatedPreview=location.hostname.endsWith('--ingressofacil.netlify.app');
 async function refreshData(){
+ if(isolatedPreview){
+  $('event-date').textContent='Modo de avaliação visual — gestão disponível na versão oficial.';
+  $('event-select').innerHTML='<option>Prévia visual</option>';
+  for(const id of ['event-select','new-ticket','new-event','new-participant','reset','search'])$(id).disabled=true;
+  $('tickets').innerHTML='<tr><td colspan="5">A gestão de dados está desativada nesta prévia.</td></tr>';
+  document.querySelectorAll('.filter').forEach(b=>b.disabled=true);
+  return false;
+ }
+
  try {const [e,p,t]=await Promise.all([api('/eventos/'),api('/participantes/'),api('/ingressos/')]); events=e;participants=p;tickets=t;if(!events.some(x=>x.id===selectedEvent))selectedEvent=events[0]?.id??null;render();window.dispatchEvent(new CustomEvent("ingresso:catalog",{detail:{events:[...events],tickets:[...tickets]}}));return true;}
  catch(e){$('event-date').textContent='Servidor indisponível';$('new-ticket').disabled=true;$('tickets').innerHTML='<tr><td colspan="5">Não foi possível carregar os dados. Confira a conexão com a API.</td></tr>';notify(e.message);window.dispatchEvent(new CustomEvent('ingresso:catalog-error'));return false;}
 }
