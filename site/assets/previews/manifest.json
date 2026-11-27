@@ -6,7 +6,8 @@
     "license": "https://www.pexels.com/license/",
     "video": "/assets/previews/encontro.mp4",
     "poster": "/assets/previews/encontro.webp",
-    "seconds": 8
+    "seconds": 8,
+    "audio": "Trilha instrumental original sintetizada para demonstração; sem amostras de terceiros."
   },
   {
     "key": "show",
@@ -15,7 +16,8 @@
     "license": "https://www.pexels.com/license/",
     "video": "/assets/previews/show.mp4",
     "poster": "/assets/previews/show.webp",
-    "seconds": 8
+    "seconds": 8,
+    "audio": "Trilha instrumental original sintetizada para demonstração; sem amostras de terceiros."
   },
   {
     "key": "esporte",
@@ -24,7 +26,8 @@
     "license": "https://www.pexels.com/license/",
     "video": "/assets/previews/esporte.mp4",
     "poster": "/assets/previews/esporte.webp",
-    "seconds": 6
+    "seconds": 6,
+    "audio": "Trilha instrumental original sintetizada para demonstração; sem amostras de terceiros."
   },
   {
     "key": "palestra",
@@ -33,6 +36,7 @@
     "license": "https://www.pexels.com/license/",
     "video": "/assets/previews/palestra.mp4",
     "poster": "/assets/previews/palestra.webp",
-    "seconds": 6
+    "seconds": 6,
+    "audio": "Trilha instrumental original sintetizada para demonstração; sem amostras de terceiros."
   }
 ]
