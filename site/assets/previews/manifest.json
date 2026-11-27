@@ -7,7 +7,14 @@
     "video": "/assets/previews/encontro.mp4",
     "poster": "/assets/previews/encontro.webp",
     "seconds": 8,
-    "audio": "Trilha instrumental original sintetizada para demonstração; sem amostras de terceiros."
+    "audio": {
+      "title": "Chill Wave",
+      "artist": "Kevin MacLeod",
+      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1600048",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "changes": "Trecho recortado, sincronizado, volume normalizado e fades aplicados.",
+      "start_seconds": 24
+    }
   },
   {
     "key": "show",
@@ -17,7 +24,14 @@
     "video": "/assets/previews/show.mp4",
     "poster": "/assets/previews/show.webp",
     "seconds": 8,
-    "audio": "Trilha instrumental original sintetizada para demonstração; sem amostras de terceiros."
+    "audio": {
+      "title": "EDM Detection Mode",
+      "artist": "Kevin MacLeod",
+      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1500026",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "changes": "Trecho recortado, sincronizado, volume normalizado e fades aplicados.",
+      "start_seconds": 48
+    }
   },
   {
     "key": "esporte",
@@ -27,7 +41,14 @@
     "video": "/assets/previews/esporte.mp4",
     "poster": "/assets/previews/esporte.webp",
     "seconds": 6,
-    "audio": "Trilha instrumental original sintetizada para demonstração; sem amostras de terceiros."
+    "audio": {
+      "title": "Electrodoodle",
+      "artist": "Kevin MacLeod",
+      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1200079",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "changes": "Trecho recortado, sincronizado, volume normalizado e fades aplicados.",
+      "start_seconds": 32
+    }
   },
   {
     "key": "palestra",
@@ -37,6 +58,13 @@
     "video": "/assets/previews/palestra.mp4",
     "poster": "/assets/previews/palestra.webp",
     "seconds": 6,
-    "audio": "Trilha instrumental original sintetizada para demonstração; sem amostras de terceiros."
+    "audio": {
+      "title": "Tech Live",
+      "artist": "Kevin MacLeod",
+      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1700030",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "changes": "Trecho recortado, sincronizado, volume normalizado e fades aplicados.",
+      "start_seconds": 18
+    }
   }
 ]
