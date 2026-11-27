@@ -8,8 +8,8 @@ async function api(path,method='GET',data){
  if(!response.ok){let detail=result.detail;throw new Error(typeof detail==='string'?detail:'Não foi possível concluir a operação.');}return result;
 }
 async function refreshData(){
- try {const [e,p,t]=await Promise.all([api('/eventos/'),api('/participantes/'),api('/ingressos/')]); events=e;participants=p;tickets=t;if(!events.some(x=>x.id===selectedEvent))selectedEvent=events[0]?.id??null;render();return true;}
- catch(e){$('event-date').textContent='Servidor indisponível';$('new-ticket').disabled=true;$('tickets').innerHTML='<tr><td colspan="5">Não foi possível carregar os dados. Confira a conexão com a API.</td></tr>';notify(e.message);return false;}
+ try {const [e,p,t]=await Promise.all([api('/eventos/'),api('/participantes/'),api('/ingressos/')]); events=e;participants=p;tickets=t;if(!events.some(x=>x.id===selectedEvent))selectedEvent=events[0]?.id??null;render();window.dispatchEvent(new CustomEvent("ingresso:catalog",{detail:{events:[...events],tickets:[...tickets]}}));return true;}
+ catch(e){$('event-date').textContent='Servidor indisponível';$('new-ticket').disabled=true;$('tickets').innerHTML='<tr><td colspan="5">Não foi possível carregar os dados. Confira a conexão com a API.</td></tr>';notify(e.message);window.dispatchEvent(new CustomEvent('ingresso:catalog-error'));return false;}
 }
 const esc=value=>String(value).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const normalize=s=>String(s).normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
