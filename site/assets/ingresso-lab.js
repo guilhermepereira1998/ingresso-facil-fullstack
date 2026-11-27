@@ -1,0 +1,11 @@
+'use strict';
+(()=>{const $=id=>document.getElementById(id);let sold=3,used=false;
+const status=(id,msg,state)=>{const e=$(id);e.textContent=msg;e.dataset.state=state||''};
+const sound=detail=>window.dispatchEvent(new CustomEvent('ingresso:notice',{detail}));
+function capacity(){const pct=sold*25;$('demo-percent').textContent=pct+'%';$('demo-ring').setAttribute('aria-label','Ocupação simulada: '+pct+'%');$('demo-ring-value').setAttribute('stroke-dasharray',pct+' 100');$('demo-capacity').textContent=sold+' / 4';$('demo-available').textContent=4-sold;$('demo-last-slot').classList.toggle('filled',sold===4);$('demo-sale').firstChild.textContent=sold===4?'Testar emissão excedente ':'Simular emissão ';}
+$('demo-sale').addEventListener('click',()=>{if(sold===4){status('demo-sale-status','Bloqueado: evento lotado. Nenhum ingresso extra emitido.','blocked');return}sold++;capacity();status('demo-sale-status','Ingresso emitido na simulação. Evento lotado.','success');sound('Ingresso emitido.')});
+$('demo-sale-reset').addEventListener('click',()=>{sold=3;capacity();status('demo-sale-status','Última vaga disponível.','')});
+$('demo-duplicate').addEventListener('click',()=>{const r=$('demo-identity-result');r.classList.add('blocked');r.querySelector('span').textContent='DUPLICIDADE IDENTIFICADA';r.querySelector('strong').textContent='Segundo ingresso bloqueado';status('demo-duplicate-status','O participante já possui ingresso neste evento.','blocked')});
+$('demo-checkin').addEventListener('click',()=>{if(used){status('demo-checkin-status','Bloqueado: ingresso já utilizado.','blocked');return}used=true;const t=$('demo-ticket-state').closest('.demo-ticket');t.classList.add('scanning','checked');$('demo-ticket-state').textContent='✓ Entrada registrada';$('demo-checkin').firstChild.textContent='Testar segunda entrada ';status('demo-checkin-status','Entrada confirmada na simulação.','success');sound('Entrada registrada.');});
+$('demo-checkin-reset').addEventListener('click',()=>{used=false;$('demo-ticket-state').closest('.demo-ticket').classList.remove('checked','scanning');$('demo-ticket-state').textContent='Aguardando entrada';$('demo-checkin').firstChild.textContent='Simular check-in ';status('demo-checkin-status','Código ilustrativo; não é um ingresso real.','')});
+})();
