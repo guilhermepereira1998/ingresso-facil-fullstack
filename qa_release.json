@@ -1,0 +1,19 @@
+{
+  "status": "PASS",
+  "online": false,
+  "background": "play/pause/reduced motion",
+  "events": 15,
+  "cards": 6,
+  "video": true,
+  "credits": true,
+  "api": true,
+  "widths": [
+    320,
+    390,
+    768,
+    1024,
+    1440
+  ],
+  "writes": 0,
+  "errors": []
+}
