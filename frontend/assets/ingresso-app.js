@@ -235,31 +235,3 @@ menu.addEventListener('click',()=>{const open=menu.getAttribute('aria-expanded')
 document.querySelectorAll('.navlinks a, .navlinks button').forEach(item=>item.addEventListener('click',closeMenu));
 document.addEventListener('keydown',event=>{if(event.key==='Escape'&&menu.getAttribute('aria-expanded')==='true'){closeMenu();menu.focus()}});
 render();refreshData();
-
-// Fundo decorativo: sem áudio, loop nativo e pausa disponível ao visitante.
-const backgroundVideo = document.getElementById('background-video');
-const motionToggle = document.getElementById('motion-toggle');
-const motionPreference = window.matchMedia('(prefers-reduced-motion: reduce)');
-let motionAllowed = !motionPreference.matches;
-backgroundVideo.muted = true;
-function updateMotionControl() {
-  const playing = !backgroundVideo.paused && !backgroundVideo.ended;
-  document.body.classList.toggle('motion-paused',!playing);
-  document.getElementById('motion-label').textContent = playing ? 'Pausar fundo' : 'Animar fundo';
-  document.getElementById('motion-icon').src = playing ? 'assets/icons/pause.svg' : 'assets/icons/play.svg';
-  motionToggle.setAttribute('aria-label', playing ? 'Pausar animação de fundo' : 'Reproduzir animação de fundo');
-}
-async function applyMotion() {
-  if (!motionAllowed || document.hidden) {
-    backgroundVideo.pause();
-  } else {
-    try { await backgroundVideo.play(); } catch { /* O pôster permanece visível se autoplay for bloqueado. */ }
-  }
-  updateMotionControl();
-}
-motionToggle.addEventListener('click', () => { motionAllowed = backgroundVideo.paused; applyMotion(); });
-backgroundVideo.addEventListener('play', updateMotionControl);
-backgroundVideo.addEventListener('pause', updateMotionControl);
-motionPreference.addEventListener('change', event => { motionAllowed = !event.matches; applyMotion(); });
-document.addEventListener('visibilitychange', applyMotion);
-applyMotion();
