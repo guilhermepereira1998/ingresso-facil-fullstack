@@ -2,6 +2,7 @@
 import os
 from datetime import date, datetime, timezone
 from pathlib import Path
+from urllib.parse import quote
 from zoneinfo import ZoneInfo
 
 from dotenv import load_dotenv
@@ -18,7 +19,13 @@ def normalizar_url(url: str) -> str:
     return url
 
 
-DATABASE_URL = normalizar_url(os.getenv("DATABASE_URL") or "sqlite:///./banco.db")
+def colocar_senha(url: str, senha: str) -> str:
+    """A senha vem em variável separada: símbolos como @ e # são codificados aqui."""
+    return url.replace("COLE_A_SENHA_AQUI", quote(senha.strip(), safe="")) if senha else url
+
+
+DATABASE_URL = normalizar_url(colocar_senha(os.getenv("DATABASE_URL") or "sqlite:///./banco.db",
+                                            os.getenv("DB_PASSWORD", "")))
 SECRET_KEY = os.getenv("SECRET_KEY", "")
 ALGORITHM = os.getenv("ALGORITHM", "HS256")
 ACCESS_TOKEN_EXPIRE_MINUTES = int(os.getenv("ACCESS_TOKEN_EXPIRE_MINUTES", "30"))

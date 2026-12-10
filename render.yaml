@@ -10,7 +10,9 @@ services:
     envVars:
       - key: PYTHON_VERSION
         value: "3.12.8"
-      - key: DATABASE_URL # cole a linha "Session pooler" do Supabase
+      - key: DATABASE_URL # linha "Session pooler" do Supabase, com COLE_A_SENHA_AQUI no lugar da senha
+        sync: false
+      - key: DB_PASSWORD # somente a senha do banco, com ou sem simbolos
         sync: false
       - key: SECRET_KEY
         generateValue: true
