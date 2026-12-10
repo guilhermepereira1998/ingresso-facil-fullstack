@@ -4,6 +4,10 @@ Cada pergunta tem: **Falar** (resposta oral), **Entender** (explicação), **Ver
 
 ---
 
+{{incluir:equipe.md}}
+
+---
+
 ## Nível básico
 
 ### 1. Qual problema o Ingresso Fácil resolve?
@@ -329,8 +333,8 @@ Cada pergunta tem: **Falar** (resposta oral), **Entender** (explicação), **Ver
 **Ver:** netlify.toml. **E se:** então quem roda a API? O Render.
 
 ### 63. Onde o FastAPI está hospedado?
-**Falar:** localmente no computador; online, no Render (quando publicado).
-**Entender:** responda só com o que estiver publicado no dia.
+**Falar:** no Render, em https://ingresso-facil.onrender.com; localmente, no próprio computador.
+**Entender:** o Render executa o Uvicorn e o banco fica no Supabase.
 **Ver:** render.yaml. **E se:** por que não carregou na hora? No plano gratuito o serviço dorme.
 
 ### 64. Como diferencia admin de usuário comum?

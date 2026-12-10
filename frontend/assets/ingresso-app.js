@@ -28,7 +28,7 @@ async function refreshData(){
   if(seq!==loadSeq)return false;
   const [e,t,p]=await Promise.all([api('/eventos'),me?api('/ingressos'):[],me?.admin?api('/participantes'):[]]);
   if(seq!==loadSeq)return false;
-  user=me;events=e;tickets=t;participants=p;loadState='ok';
+  user=me;events=e.filter(x=>x.ativo!==false);tickets=t;participants=p;loadState='ok';
   if(!events.some(x=>x.id===selectedEvent))selectedEvent=events[0]?.id??null;
   render();
   if($('ticket-dialog').open&&selectedTicket){if(tickets.some(x=>x.id===selectedTicket.id))showTicket(selectedTicket.id);else $('ticket-dialog').close()}

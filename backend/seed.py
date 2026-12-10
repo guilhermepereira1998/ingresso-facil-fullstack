@@ -13,9 +13,7 @@ from security import bcrypt_context
 
 # nome, dias a partir de hoje, capacidade, local, preço
 EVENTOS = [
-    ("Show Acústico", 30, 100, "Teatro Central", "40.00"),
     ("Palestra de Tecnologia", 45, 60, "Auditório do Campus", "0.00"),
-    ("Torneio Esportivo", 60, 200, "Ginásio Municipal", "15.50"),
     ("Encontro de Estudantes", 75, 2, "Sala 12", "10.00"),
 ]
 PARTICIPANTES = [

@@ -31,6 +31,7 @@ def trecho(arquivo: str, nome: str) -> list[str]:
 
 def blocos(texto: str):
     """Devolve (tipo, conteúdo): titulo, paragrafo, item, codigo, tabela, imagem, quebra."""
+    texto = re.sub(r"\{\{incluir:([\w.-]+)\}\}", lambda m: (DOCS / m[1]).read_text(encoding="utf-8"), texto)
     linhas = texto.splitlines()
     i = 0
     while i < len(linhas):

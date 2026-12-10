@@ -236,7 +236,7 @@ O site chama a API com fetch, em frontend/assets/api.js. O token fica em session
 - **Banco:** Supabase (PostgreSQL).
 - **Netlify:** opcional, só para o site; netlify.toml publica a pasta frontend.
 
-O passo a passo está em docs/publicacao.md. Os endereços online devem ser anotados aqui depois de publicados e conferidos.
+**Sistema publicado:** https://ingresso-facil.onrender.com (Swagger em /docs e ReDoc em /redoc). Banco no Supabase. O passo a passo está em docs/publicacao.md.
 
 ## 11. Testes e evidências
 
@@ -253,7 +253,9 @@ Execução real em 10/12/2026, em contêiner Docker com Python 3.12:
 
 Cobertura: cadastro válido, e-mail duplicado e inválido, login certo e errado, token vencido ou adulterado, compra, lotação, duas compras simultâneas da última vaga, entrada repetida, ingresso cancelado, redução inválida de capacidade, acesso a ingresso alheio e permissão de administrador.
 
-**Ainda não testado:** publicação online (Render e Supabase), comunicação Netlify, cliques manuais em todas as telas e o RODAR.bat no computador da apresentação.
+**Publicação conferida:** site, /docs, /redoc e /eventos responderam 200; rotas privadas responderam 401 sem login.
+
+**Ainda não testado:** login de administrador na versão online, comunicação Netlify, cliques manuais em todas as telas e o RODAR.bat no computador da apresentação.
 
 ![Página inicial do sistema](img/site.png)
 
@@ -282,6 +284,8 @@ Cobertura: cadastro válido, e-mail duplicado e inválido, login certo e errado,
 | Routers separados com prefixo | 1 | auth, evento, participante, ingresso | main.py |
 | Landing page: título, problema, solução, como funciona, tecnologias, equipe, chamada | 5 | frontend/index.html e projeto.html | página aberta |
 | Não vender acima da capacidade (Tema 5) | 9 | ingresso_service.vender | teste de compras simultâneas |
+
+{{incluir:equipe.md}}
 
 ## 14. Conclusão e referências
 
