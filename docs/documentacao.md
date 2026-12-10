@@ -287,7 +287,7 @@ Cobertura: cadastro válido, e-mail duplicado e inválido, login certo e errado,
 
 O sistema atende à regra central do tema e aos itens técnicos obrigatórios, com um único código para SQLite e PostgreSQL.
 
-**Limitações:** não há pagamento real nem confirmação de e-mail; quem criar conta com o e-mail de um participante já cadastrado passa a ver os ingressos dele.
+**Limitações:** não há pagamento real nem confirmação de e-mail. Por segurança, uma conta nova não é ligada a um participante já cadastrado pelo administrador: sem confirmar o e-mail, qualquer pessoa assumiria os ingressos de outra.
 
 **Referências:**
 

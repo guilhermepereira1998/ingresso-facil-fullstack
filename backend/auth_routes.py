@@ -20,12 +20,11 @@ def criar_conta(dados: CriarConta, session: Annotated[Session, Depends(get_db)])
     if session.query(Usuario).filter(Usuario.email == dados.email).first():
         raise HTTPException(409, EMAIL_REPETIDO)
 
-    # Se o administrador já cadastrou essa pessoa, a conta é vinculada a ela
-    participante = session.query(Participante).filter(Participante.email == dados.email).first()
-    if participante and participante.usuario:
+    # Sem confirmação de e-mail, não ligamos a conta nova a um participante que já existe:
+    # senão qualquer pessoa assumiria os ingressos de quem soubesse o e-mail
+    if session.query(Participante).filter(Participante.email == dados.email).first():
         raise HTTPException(409, EMAIL_REPETIDO)
-    if not participante:
-        participante = Participante(dados.nome, dados.email)
+    participante = Participante(dados.nome, dados.email)
 
     # admin fica sempre False: ninguém vira administrador pela API
     usuario = Usuario(dados.nome, dados.email, bcrypt_context.hash(dados.senha),

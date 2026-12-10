@@ -50,7 +50,7 @@ Público: `GET /saude` (testa o banco), `GET /eventos`, `GET /eventos/{id}`, `GE
 
 | Rota | Quem | Códigos / regra |
 |---|---|---|
-| POST /auth/criar_conta {nome,email,senha 8..72} | público | 201; e-mail repetido 409; cria ou vincula participante pelo e-mail; admin sempre false |
+| POST /auth/criar_conta {nome,email,senha 8..72} | público | 201; e-mail repetido 409; cria o participante; e-mail de participante já cadastrado 409 (não vincula sem confirmar o e-mail); admin sempre false |
 | POST /auth/login {email,senha} | público | 200 {access_token, token_type:"Bearer"}; 401 mensagem única |
 | GET /auth/me | logado | 200 {id,nome,email,admin,participante_id}; 401 |
 | POST /eventos | admin | 201 |

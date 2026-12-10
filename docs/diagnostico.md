@@ -33,8 +33,8 @@ remoção (CRUD), autenticação bcrypt/JWT, Alembic, usuários/permissões.
 ## Riscos
 - Prazo curto para Supabase, hospedagem e documento Word/PDF.
 - Hospedagem gratuita de API costuma “dormir” após inatividade.
-- Sem verificação de e-mail, quem criar conta com o e-mail de um participante já cadastrado passa a ver os
-  ingressos dele. Aceito para o escopo acadêmico; documentar na apresentação.
+- Sem verificação de e-mail: conta nova não é ligada a participante já cadastrado (evita assumir ingressos
+  de outra pessoa); por isso quem foi cadastrado só pelo administrador não cria conta com o mesmo e-mail.
 - Apresentação: o grupo precisa estudar o código novo; ele é diferente do original.
 
 ## Acessos necessários (etapas 05 e 08)

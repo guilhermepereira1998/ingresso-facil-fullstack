@@ -23,11 +23,11 @@ def test_conta_repetida_409_inclusive_com_maiusculas(cliente):
     assert r.status_code == 409
 
 
-def test_conta_vincula_participante_existente(cliente, admin):
+def test_conta_nao_assume_participante_existente(cliente, admin):
     p = cliente.post("/participantes", headers=admin,
                      json={"nome": "Ana", "email": "ana@example.test"}).json()
-    _, conta = novo_usuario(cliente)
-    assert conta["participante_id"] == p["id"]
+    r = cliente.post("/auth/criar_conta", json={"nome": "Outra pessoa", "email": p["email"], "senha": SENHA})
+    assert r.status_code == 409
 
 
 def test_ninguem_vira_admin_pela_api(cliente):
