@@ -48,7 +48,7 @@ function resetSession(){
  loadSeq++;viewSeq++;
  user=null;participants=[];tickets=[];selectedTicket=null;saleEventId=null;filter='todos';loadState='loading';
  DIALOGS.forEach(id=>{if($(id).open)$(id).close()});
- ['dialog-id','dialog-title','dialog-status','dialog-event','dialog-email','dialog-value','dialog-code','dialog-rule','sale-participant'].forEach(id=>$(id).textContent='');
+ ['dialog-id','dialog-title','dialog-status','dialog-event','dialog-email','dialog-value','dialog-code','dialog-art','dialog-rule','sale-participant'].forEach(id=>$(id).textContent='');
  $('search').value='';
  document.querySelectorAll('.filter').forEach(x=>x.setAttribute('aria-pressed',String(x.dataset.filter==='todos')));
  render();
@@ -116,6 +116,7 @@ function showTicket(id){
  $('dialog-email').textContent=ticket.participante_email;
  $('dialog-value').textContent=`Valor: ${money(ticket.valor)}`;
  $('dialog-code').textContent=ticket.codigo;
+ $('dialog-art').innerHTML=window.Passe.art(ticket.codigo);
  $('use-ticket').hidden=!isAdmin();$('use-ticket').disabled=!valid||working;
  $('cancel-ticket').hidden=!valid;$('cancel-ticket').disabled=working;
  $('dialog-rule').textContent=ticket.status==='UTILIZADO'?'Entrada já registrada. Este ingresso não pode ser reutilizado ou reativado.'
