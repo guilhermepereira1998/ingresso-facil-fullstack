@@ -1,0 +1,20 @@
+# Publicação no Render: um único serviço entrega a API e o site (pasta frontend).
+services:
+  - type: web
+    name: ingresso-facil
+    runtime: python
+    plan: free
+    buildCommand: pip install -r backend/requirements.txt
+    startCommand: cd backend && alembic upgrade head && python seed.py && uvicorn main:app --host 0.0.0.0 --port $PORT
+    healthCheckPath: /saude
+    envVars:
+      - key: PYTHON_VERSION
+        value: "3.12.8"
+      - key: DATABASE_URL # cole a linha "Session pooler" do Supabase
+        sync: false
+      - key: SECRET_KEY
+        generateValue: true
+      - key: ADMIN_EMAIL
+        sync: false
+      - key: ADMIN_PASSWORD
+        sync: false
